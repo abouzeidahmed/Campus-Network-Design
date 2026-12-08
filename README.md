@@ -31,7 +31,10 @@ The network is designed to provide a scalable, reliable, and structured infrastr
 - **Server Environment:** Windows Server
 
 ## Network Topology
-*The complete network topology will be displayed here.*
+## Network Topology
+## Network Topology
+
+![Campus Network Topology](campus-topology.webp)
 
 ## Project Implementation
 Detailed configurations, implementation steps, and verification results will be added progressively.
