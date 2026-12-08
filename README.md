@@ -32,9 +32,18 @@ The network is designed to provide a scalable, reliable, and structured infrastr
 
 ## Network Topology
 ## Network Topology
-## Network Topology
 
-![Campus Network Topology](campus-topology.webp)
+### Campus Network
+![Campus Network](Campuse-Network.JPG)
+
+### Branch 1
+![Branch 1](Branch1.JPG)
+
+### Branch 2
+![Branch 2](Branch2.JPG)
+
+### Data Center
+![Data Center](Data-center.JPG)
 
 ## Project Implementation
 Detailed configurations, implementation steps, and verification results will be added progressively.
