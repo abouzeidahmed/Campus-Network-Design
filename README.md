@@ -1,39 +1,28 @@
-# Campus Network Design & Implementation
+# Enterprise Campus Network Design & Implementation
+
+**A Multi-Building Enterprise Campus Network Lab using PNETLab**
 
 ## Project Overview
-This project demonstrates the design and implementation of an enterprise Campus Network using **PNETLab**.
 
-The network is designed to provide a scalable, reliable, and structured infrastructure for a multi-building university campus.
+This project demonstrates the design and implementation of an enterprise campus network infrastructure for a university environment.
 
-## Project Objectives
-- Design a structured campus network topology.
-- Implement VLAN segmentation.
-- Configure Inter-VLAN Routing.
-- Implement Layer 2 redundancy and loop prevention.
-- Configure EtherChannel for link aggregation.
-- Establish dynamic routing and network connectivity.
-- Provide Internet connectivity for campus networks.
+The network includes multiple campus buildings, a dedicated Data Center, network segmentation, routing, redundancy, and centralized Windows Server services.
 
-## Technologies & Protocols
-- VLANs & Trunking
-- Inter-VLAN Routing
-- HSRP (Hot Standby Router Protocol)
-- Rapid-PVST+
-- EtherChannel
-- OSPF
-- Network Redundancy
-- Cisco IOS
-- Windows Server – Data Center Services
+The project was implemented and documented using PNETLab.
 
-## Lab Environment
-- **Network Simulator:** PNETLab
-- **Devices:** Cisco Routers and Switches
-- **Server Environment:** Windows Server
+## Network Architecture
+
+The infrastructure consists of:
+
+- Two campus buildings with separate departmental VLANs.
+- A centralized Data Center.
+- Dedicated Network Management VLAN.
+- Redundant network gateways.
+- Centralized network services.
 
 ## Network Topology
-## Network Topology
 
-### Campus Network
+### Main Campus Network
 ![Campus Network](Campuse-Network.JPG)
 
 ### Branch 1
@@ -45,10 +34,56 @@ The network is designed to provide a scalable, reliable, and structured infrastr
 ### Data Center
 ![Data Center](Data-center.JPG)
 
-## Project Implementation
-Detailed configurations, implementation steps, and verification results will be added progressively.
+## Technologies & Protocols
+
+| Category | Technologies |
+|---|---|
+| Switching | VLANs, Trunking, EtherChannel |
+| Routing | Inter-VLAN Routing, OSPF |
+| Redundancy | HSRP, Rapid-PVST+ |
+| Server Infrastructure | Windows Server |
+| Network Services | Active Directory, DNS, DHCP, AAA, SYSLOG |
+| Network Management | Management VLAN |
+
+## VLAN Distribution
+
+| Network Segment | VLAN IDs |
+|---|---|
+| Left Building | 10, 20, 30, 40 |
+| Right Building | 50, 60, 70, 80 |
+| Network Management | 100 |
+| Data Center | 110, 120, 130, 140 |
+
+### Data Center Services
+
+| VLAN | Service |
+|---|---|
+| 110 | Domain Controller & DNS |
+| 120 | AAA |
+| 130 | DHCP |
+| 140 | SYSLOG |
+
+## Project Documentation
+
+Detailed technical documentation is available below:
+
+- [Network Architecture](Documentation/Network-Architecture.md)
+- [VLAN & IP Addressing](Documentation/VLAN-and-IP-Addressing.md)
+- [Routing & Redundancy](Documentation/Routing-and-Redundancy.md)
+- [Data Center Services](Documentation/Data-Center-Services.md)
+
+## Lab Environment
+
+- **Platform:** PNETLab
+- **Network Devices:** Cisco Routers and Switches
+- **Server Platform:** Windows Server
+
+## Project Scope
+
+The project covers network design, implementation, logical segmentation, routing, redundancy, and centralized Data Center services.
 
 ## Author
+
 **Ahmed Abouzeid**
 
 [GitHub Profile](https://github.com/abouzeidahmed)
