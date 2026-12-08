@@ -72,10 +72,23 @@ Detailed technical documentation is available below:
 - [Routing & Redundancy](Documentation/Routing-and-Redundancy.md)
 - [Data Center Services](Documentation/Data-Center-Services.md)
 
+## Configuration Files
+
+Device-oriented Cisco IOS-style configuration baselines and templates are organized by network layer:
+
+- [VLAN Database](Configurations/01-VLAN-Database.cfg)
+- [Access Switches](Configurations/Access-Switches/)
+- [Distribution Switches](Configurations/Distribution-Switches/)
+- [Core Switches](Configurations/Core-Switches/)
+- [Edge Router](Configurations/Edge-Router/)
+- [Data Center Access Switches](Configurations/Data-Center-Access-Switches/)
+
+**Configuration note:** These files document the intended device roles and provide configuration baselines/templates. Interface IDs, IP addressing, routing parameters, HSRP groups, and other topology-specific values must be checked against the actual lab before applying. Commented examples and placeholders are not complete, ready-to-deploy configurations.
+
 ## Lab Environment
 
 - **Platform:** PNETLab
-- **Network Devices:** Cisco Routers and Switches
+- **Network Devices:** Cisco IOL L2 and IOL L3
 - **Server Platform:** Windows Server
 
 ## Project Scope
